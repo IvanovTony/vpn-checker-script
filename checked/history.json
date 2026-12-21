@@ -73,8 +73,8 @@
   },
   "vless://8f704ed6-9a1a-4d04-94dd-1bff501716de@85.90.197.220:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4&security=reality&sid=94acb54627612d43&sni=www.cloudflare.com&type=raw": {
     "alive": true,
-    "latency": 4541,
-    "time": 1797760572.5555527,
+    "latency": 301,
+    "time": 1797826420.1002216,
     "country": "NO"
   },
   "vless://dc2259c4-388e-4285-ba18-df619b6672b6@82.118.16.187:443?encryption=none&flow=xtls-rprx-vision&pbk=R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU&security=reality&sid=cd6065902eea7a02&sni=www.cloudflare.com&type=raw": {
@@ -269,36 +269,6 @@
     "time": 1797807944.3871512,
     "country": "PL"
   },
-  "vless://b6db54cb-d339-48e4-ad8b-29939adb3222@37.9.4.77:475?encryption=none&fp=firefox&mode=multi&pbk=idGtlt1g5Al8-H1gsVHZ09a1U0csY2f8uLFvqnCagTs&security=reality&serviceName=Gun&sid=4f8c58976c6f3d10&sni=x5media.ru&type=grpc": {
-    "alive": true,
-    "latency": 251,
-    "time": 1797566928.3884273,
-    "country": "FI"
-  },
-  "vless://b6db54cb-d339-48e4-ad8b-29939adb3222@37.9.4.77:484?encryption=none&fp=firefox&mode=multi&pbk=BHh406EskyC5SBV3DazrOh8uWofDOfIKv9QjAT103WE&security=reality&serviceName=Gun&sid=23527c30e376ab3e&sni=max.ru&type=grpc": {
-    "alive": true,
-    "latency": 270,
-    "time": 1797566928.3884273,
-    "country": "FI"
-  },
-  "vless://b6db54cb-d339-48e4-ad8b-29939adb3222@37.9.4.77:479?encryption=none&fp=firefox&mode=multi&pbk=UpN19fYHmNJZroQMKq3KOEfxKIE2W8qr8xB9bbhtuys&security=reality&serviceName=Gun&sid=152759922238ee1c&sni=x5media.ru&type=grpc": {
-    "alive": true,
-    "latency": 293,
-    "time": 1797566928.3884273,
-    "country": "FI"
-  },
-  "vless://b6db54cb-d339-48e4-ad8b-29939adb3222@37.9.4.77:488?encryption=none&fp=firefox&mode=multi&pbk=pJorLmJ7KpkzCh5C4MIiFMQjn2Lc-CvK0Vlu-bIS2HA&security=reality&serviceName=Gun&sid=5e7e198be63ffb09&sni=x5media.ru&type=grpc": {
-    "alive": true,
-    "latency": 252,
-    "time": 1797566928.3884273,
-    "country": "FI"
-  },
-  "vless://b6db54cb-d339-48e4-ad8b-29939adb3222@37.9.4.77:487?encryption=none&fp=firefox&mode=multi&pbk=qaCPVLlkxLNs1j2ujRYe8m-Bic5XY24uSW9NCKrk-lI&security=reality&serviceName=Gun&sid=2310e87572788742&sni=max.ru&type=grpc": {
-    "alive": true,
-    "latency": 276,
-    "time": 1797566928.3884273,
-    "country": "FI"
-  },
   "vless://ada7e824-5efe-46f9-bbe9-0568f7798800@82.202.180.130:443?encryption=none&fp=firefox&mode=gun&pbk=w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0&security=reality&serviceName=google.storage.v2.Storage&sid=316d0a3751f3122d&sni=api-05.maxcdn.lc&spx=%2F&type=grpc": {
     "alive": true,
     "latency": 520,
@@ -394,5 +364,29 @@
     "latency": 365,
     "time": 1797807944.3871512,
     "country": "SE"
+  },
+  "vless://385be406-5896-48fc-ad87-9db8da9a0e71@79.174.92.101:443?alpn=h2&encryption=none&extra=null&fp=ios&host=wh.ducksapi.com&mode=stream-one&path=%2Fstream&security=tls&sni=wh.ducksapi.com&type=xhttp": {
+    "alive": true,
+    "latency": 285,
+    "time": 1797826420.1002216,
+    "country": "NO"
+  },
+  "vless://7915d574-e8c1-4ad0-94b4-e334d971e056@185.86.145.64:16668?encryption=none&flow=xtls-rprx-vision&fp=edge&pbk=byWaxnWmdea9gG1p8erdBdE3VRXc4PpZeJNEZJB4SVA&security=reality&sid=15bd767ac761962b&sni=passport.yandex.ru&type=raw": {
+    "alive": true,
+    "latency": 942,
+    "time": 1797826420.1002216,
+    "country": "NO"
+  },
+  "vless://7915d574-e8c1-4ad0-94b4-e334d971e056@185.86.145.64:16668?encryption=none&flow=xtls-rprx-vision&fp=ios&pbk=byWaxnWmdea9gG1p8erdBdE3VRXc4PpZeJNEZJB4SVA&security=reality&sid=15bd767ac761962b&sni=passport.yandex.ru&spx=%2F&type=raw": {
+    "alive": true,
+    "latency": 936,
+    "time": 1797826420.1002216,
+    "country": "NO"
+  },
+  "vless://7915d574-e8c1-4ad0-94b4-e334d971e056@185.86.145.64:16668?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=byWaxnWmdea9gG1p8erdBdE3VRXc4PpZeJNEZJB4SVA&security=reality&sid=15bd767ac761962b&sni=passport.yandex.ru&spx=%2F&type=raw": {
+    "alive": true,
+    "latency": 954,
+    "time": 1797826420.1002216,
+    "country": "NO"
   }
 }
