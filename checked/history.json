@@ -194,8 +194,8 @@
   "vless://975fc322-6e38-434b-a53c-d39fed49b9a9@47.251.108.158:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs&security=reality&sid=896f52ba2cfca903&sni=www.cloudflare.com&type=raw": {
     "alive": true,
     "latency": 997,
-    "time": 1798024318.202335,
-    "country": "ES"
+    "time": 1798090755.1767266,
+    "country": "IT"
   },
   "vless://975fc322-6e38-434b-a53c-d39fed49b9a9@47.251.108.158:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs&security=reality&sid=896f52ba2cfca903&sni=www.cloudflare.com&type=raw": {
     "alive": true,
@@ -251,30 +251,6 @@
     "time": 1797937252.1384287,
     "country": "DK"
   },
-  "vless://385be406-5896-48fc-ad87-9db8da9a0e71@79.174.92.101:443?alpn=h2&encryption=none&extra=null&fp=ios&host=wh.ducksapi.com&mode=stream-one&path=%2Fstream&security=tls&sni=wh.ducksapi.com&type=xhttp": {
-    "alive": true,
-    "latency": 285,
-    "time": 1797826420.1002216,
-    "country": "NO"
-  },
-  "vless://7915d574-e8c1-4ad0-94b4-e334d971e056@185.86.145.64:16668?encryption=none&flow=xtls-rprx-vision&fp=edge&pbk=byWaxnWmdea9gG1p8erdBdE3VRXc4PpZeJNEZJB4SVA&security=reality&sid=15bd767ac761962b&sni=passport.yandex.ru&type=raw": {
-    "alive": true,
-    "latency": 942,
-    "time": 1797826420.1002216,
-    "country": "NO"
-  },
-  "vless://7915d574-e8c1-4ad0-94b4-e334d971e056@185.86.145.64:16668?encryption=none&flow=xtls-rprx-vision&fp=ios&pbk=byWaxnWmdea9gG1p8erdBdE3VRXc4PpZeJNEZJB4SVA&security=reality&sid=15bd767ac761962b&sni=passport.yandex.ru&spx=%2F&type=raw": {
-    "alive": true,
-    "latency": 936,
-    "time": 1797826420.1002216,
-    "country": "NO"
-  },
-  "vless://7915d574-e8c1-4ad0-94b4-e334d971e056@185.86.145.64:16668?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=byWaxnWmdea9gG1p8erdBdE3VRXc4PpZeJNEZJB4SVA&security=reality&sid=15bd767ac761962b&sni=passport.yandex.ru&spx=%2F&type=raw": {
-    "alive": true,
-    "latency": 954,
-    "time": 1797826420.1002216,
-    "country": "NO"
-  },
   "vless://7914b0c4-dbef-437c-8034-13f45ea204ea@185.86.145.43:7443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&type=raw": {
     "alive": true,
     "latency": 4290,
@@ -316,5 +292,17 @@
     "latency": 4466,
     "time": 1798051380.6076927,
     "country": "CH"
+  },
+  "vless://7914b0c4-dbef-437c-8034-13f45ea204ea@212.233.78.68:7452?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&spx=%2F&type=raw": {
+    "alive": true,
+    "latency": 4289,
+    "time": 1798090755.1767266,
+    "country": "IT"
+  },
+  "vless://7914b0c4-dbef-437c-8034-13f45ea204ea@212.233.78.68:7452?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&spx=%2F&type=raw": {
+    "alive": true,
+    "latency": 3528,
+    "time": 1798090755.1767266,
+    "country": "IT"
   }
 }
