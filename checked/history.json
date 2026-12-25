@@ -55,9 +55,9 @@
   },
   "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?encryption=none&flow=xtls-rprx-vision&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sid=01&sni=fuck.rkn&type=raw": {
     "alive": true,
-    "latency": 316,
-    "time": 1798146176.8120391,
-    "country": "DE"
+    "latency": 225,
+    "time": 1798212560.2806919,
+    "country": "EE"
   },
   "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sid=01&sni=fuck.rkn&type=raw": {
     "alive": true,
@@ -143,12 +143,6 @@
     "time": 1798174250.1029608,
     "country": "AT"
   },
-  "vless://8981b7f8-b56b-4096-ad77-e3c7fe34395d@91.215.41.72:443?alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22packet-up%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%2296-1040%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingKey%22%3A%22_t%22%2C%22xPaddingHeader%22%3A%22X-Media-Token%22%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22header%22%2C%22uplinkDataKey%22%3A%22X-Media-Chunk%22%2C%22uplinkChunkSize%22%3A%224096%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%2216384%22%2C%22scMinPostsIntervalMs%22%3A%2215%22%2C%22scMaxBufferedPosts%22%3A1000%2C%22scStreamUpServerSecs%22%3A%220%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%220%22%2C%22maxConnections%22%3A%228%22%2C%22cMaxReuseTimes%22%3A%2236-96%22%2C%22hMaxRequestTimes%22%3A%22320-640%22%2C%22hMaxReusableSecs%22%3A%22720-1800%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&fp=edge&host=5k7bjl.edge-assets.ru&mode=packet-up&path=%2Fapi%2Fv1%2F4x3hls9l%2Fsync%2F&security=tls&sni=5k7bjl.edge-assets.ru&type=xhttp": {
-    "alive": true,
-    "latency": 233,
-    "time": 1797937252.1384287,
-    "country": "DK"
-  },
   "vless://7914b0c4-dbef-437c-8034-13f45ea204ea@185.86.145.43:7443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&type=raw": {
     "alive": true,
     "latency": 4290,
@@ -160,12 +154,6 @@
     "latency": 4456,
     "time": 1798051380.6076927,
     "country": "ES"
-  },
-  "vless://385be406-5896-48fc-ad87-9db8da9a0e71@79.174.92.101:443?encryption=none&extra=null&fp=firefox&host=wh.ducksapi.com&mode=stream-one&path=%2Fstream&security=tls&sni=wh.ducksapi.com&type=xhttp": {
-    "alive": true,
-    "latency": 350,
-    "time": 1797937252.1384287,
-    "country": "FI"
   },
   "vless://ada7e824-5efe-46f9-bbe9-0568f7798800@82.202.178.131:443?encryption=none&fp=firefox&mode=gun&pbk=w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0&security=reality&serviceName=google.storage.v2.Storage&sid=316d0a3751f3122d&sni=api-06.maxcdn.cx&type=grpc": {
     "alive": true,
@@ -211,8 +199,8 @@
   },
   "vless://7914b0c4-dbef-437c-8034-13f45ea204ea@185.86.147.201:7443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&type=raw": {
     "alive": true,
-    "latency": 397,
-    "time": 1798126030.1607094,
+    "latency": 572,
+    "time": 1798212560.2806919,
     "country": "BE"
   },
   "vless://7914b0c4-dbef-437c-8034-13f45ea204ea@185.86.147.201:7452?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&spx=%2F&type=raw": {
@@ -238,5 +226,23 @@
     "latency": 388,
     "time": 1798146176.8120391,
     "country": "ES"
+  },
+  "vless://2407da5e-ab70-47d2-89f6-faf2fc285d00@82.202.176.139:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&security=reality&sni=smart-api28.maxcdn.cx&type=raw": {
+    "alive": true,
+    "latency": 2966,
+    "time": 1798212560.2806919,
+    "country": "FI"
+  },
+  "vless://2407da5e-ab70-47d2-89f6-faf2fc285d00@82.202.176.139:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&security=reality&sni=smart-api28.maxcdn.cx&type=raw": {
+    "alive": true,
+    "latency": 2969,
+    "time": 1798212560.2806919,
+    "country": "PL"
+  },
+  "vless://2407da5e-ab70-47d2-89f6-faf2fc285d00@82.202.176.139:443?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&security=reality&sni=smart-api28.maxcdn.cx&type=raw": {
+    "alive": true,
+    "latency": 4319,
+    "time": 1798212560.2806919,
+    "country": "PL"
   }
 }
