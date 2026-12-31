@@ -43,9 +43,9 @@
   },
   "vless://975fc322-6e38-434b-a53c-d39fed49b9a9@47.251.108.158:443?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs&security=reality&sid=896f52ba2cfca903&sni=www.cloudflare.com&type=raw": {
     "alive": true,
-    "latency": 271,
-    "time": 1798646370.2230587,
-    "country": "AT"
+    "latency": 1867,
+    "time": 1798694000.8462977,
+    "country": "IT"
   },
   "vless://975fc322-6e38-434b-a53c-d39fed49b9a9@47.251.108.158:443?encryption=none&flow=xtls-rprx-vision&fp=ios&pbk=SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs&security=reality&sid=896f52ba2cfca903&sni=www.cloudflare.com&type=raw": {
     "alive": true,
@@ -101,77 +101,11 @@
     "time": 1798581644.547512,
     "country": "NL"
   },
-  "vless://70846b91-caf2-4372-ac6b-f767879dd3a9@82.202.176.138:443?encryption=none&fp=firefox&mode=gun&pbk=1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw&security=reality&serviceName=google.storage.v2.Storage&sid=70c20a2f5a7d542e&sni=api-01.maxcdn.cx&spx=%2F&type=grpc": {
-    "alive": true,
-    "latency": 543,
-    "time": 1798433902.980076,
-    "country": "FI"
-  },
-  "vless://8639c538-cc6c-4acd-8bbe-0ba1cdbcd258@95.163.232.67:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=EVyKqpzW9wK2AB0Qda5PTOmhcaNXnGTz_RlDYjLPKCU&security=reality&sid=1d6f7adcaa62b39d&sni=95.163.232.67&type=raw": {
-    "alive": true,
-    "latency": 425,
-    "time": 1798433902.980076,
-    "country": "FI"
-  },
-  "vless://8639c538-cc6c-4acd-8bbe-0ba1cdbcd258@95.163.232.67:8443?encryption=none&flow=xtls-rprx-vision&fp=edge&pbk=EVyKqpzW9wK2AB0Qda5PTOmhcaNXnGTz_RlDYjLPKCU&security=reality&sid=1d6f7adcaa62b39d&sni=95.163.232.67&type=raw": {
-    "alive": true,
-    "latency": 424,
-    "time": 1798433902.980076,
-    "country": "NO"
-  },
-  "vless://8639c538-cc6c-4acd-8bbe-0ba1cdbcd258@95.163.232.67:2053?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=P8GkIQ-c5ktdccmsfEPiiaEQdYXW4B2zeOX-HD0uHSM&security=reality&sid=e2dd241a0a5c14f1&sni=95.163.232.67&type=raw": {
-    "alive": true,
-    "latency": 408,
-    "time": 1798433902.980076,
-    "country": "FI"
-  },
-  "vless://28e74776-6d9f-447a-a826-a4cecdb51b96@185.31.113.61:443?encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingKey%22%3A%22_t%22%2C%22xPaddingHeader%22%3A%22X-CSRFToken%22%2C%22xPaddingPlacement%22%3A%22queryInHeader%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22uplinkHTTPMethod%22%3A%22DELETE%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22uplinkDataKey%22%3A%22%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22noGRPCHeader%22%3Atrue%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22scMaxBufferedPosts%22%3A0%2C%22scStreamUpServerSecs%22%3A%220%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%220%22%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&fp=firefox&host=93b1711c-92c8-46ab-932d-e969f56bb3c2.selcdn.net&mode=packet-up&path=%2Fapi%2Ffeed%2Farticles.ex%2F&security=tls&sni=93b1711c-92c8-46ab-932d-e969f56bb3c2.selcdn.net&type=xhttp": {
-    "alive": true,
-    "latency": 232,
-    "time": 1798433902.980076,
-    "country": "FI"
-  },
-  "vless://8639c538-cc6c-4acd-8bbe-0ba1cdbcd258@84.23.52.100:24443?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=2i0Ts_clPXJWv_gtpgo4Wsqrn10V7Y3xI1YGssvVD1w&security=reality&sid=8d31ee9fb75b3061&sni=168.113.140.230&type=raw": {
-    "alive": true,
-    "latency": 378,
-    "time": 1798433902.980076,
-    "country": "NO"
-  },
-  "vless://8639c538-cc6c-4acd-8bbe-0ba1cdbcd258@84.23.52.100:24443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=2i0Ts_clPXJWv_gtpgo4Wsqrn10V7Y3xI1YGssvVD1w&security=reality&sid=8d31ee9fb75b3061&sni=168.113.140.230&type=raw": {
-    "alive": true,
-    "latency": 405,
-    "time": 1798433902.980076,
-    "country": "FI"
-  },
-  "vless://8639c538-cc6c-4acd-8bbe-0ba1cdbcd258@84.23.52.100:31443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=NbM-wZNFaIVCcNm-kBWn9LjaGqDilHDyMnkkZR9dSRY&security=reality&sid=57e9cdb380db42e9&sni=168.113.140.230&type=raw": {
-    "alive": true,
-    "latency": 461,
-    "time": 1798433902.980076,
-    "country": "FI"
-  },
   "vless://187a5654-dea9-4637-b072-eb0580387ea6@185.86.145.62:11340?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=eA0LcbfOAZPK-RvFD2gOLUBEyjKZ6iTpkQK4iiPFGhQ&security=reality&sid=488458f79bd1ca25&sni=pic.rutubelist.ru&type=raw": {
     "alive": true,
     "latency": 523,
     "time": 1798483062.5820475,
     "country": "DE"
-  },
-  "vless://8639c538-cc6c-4acd-8bbe-0ba1cdbcd258@84.23.52.100:35443?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=0Ia1sCfeLI-5G5W3IJS5S-mrI7Aqh6cTq_zjbX-F0Sc&security=reality&sid=7e65f4ee76a5f288&sni=168.113.140.230&type=raw": {
-    "alive": true,
-    "latency": 508,
-    "time": 1798433902.980076,
-    "country": "NO"
-  },
-  "vless://8639c538-cc6c-4acd-8bbe-0ba1cdbcd258@84.23.52.100:33443?encryption=none&flow=xtls-rprx-vision&fp=ios&pbk=ESA_22JlFbpn_O5KNfnBypvcm73ZXpIj7wCqt2f86Fg&security=reality&sid=9a352ffdf73da293&sni=168.113.140.230&type=raw": {
-    "alive": true,
-    "latency": 648,
-    "time": 1798433902.980076,
-    "country": "NO"
-  },
-  "vless://8639c538-cc6c-4acd-8bbe-0ba1cdbcd258@84.23.52.100:30443?encryption=none&flow=xtls-rprx-vision&fp=edge&pbk=8-lVD9TDgAuKvDKI4GxokgSp-Tsv-eftbUSU0uAErwU&security=reality&sid=f746ec64971192bf&sni=168.113.140.230&type=raw": {
-    "alive": true,
-    "latency": 644,
-    "time": 1798433902.980076,
-    "country": "FR"
   },
   "vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?alpn=h2&encryption=none&fp=firefox&mode=gun&security=tls&serviceName=xcterm.de&sni=xcterm.com&type=grpc": {
     "alive": true,
